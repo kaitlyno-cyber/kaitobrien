@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link rel="stylesheet" href=beasts-of-burden.css>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap" rel="stylesheet">
+</head>
+
+<h1 class="hidden">beasts of burden</h1>
+<body>
+    <div class="container">
+        <img id=joanns src="images/joanns.jpg" alt="Beasts of Burden Image 1" class="image">
+        <div class="heading-1">
+            <h2 onmouseover="swapPhoto(); hideText(); textAppear();">Beasts of Burden</h2>
+        </div>
+ 
+
+
+<h2 id="next" class="button-off" onclick="goToNextPage();">next</h2>
+
+<button class="button3" onclick="goToMenu();">menu</button></body>
+
+<script>
+function swapPhoto(){
+
+    document.getElementById("joanns").src="images/jiffy-lube.jpg";
+}
+function hideText(){
+    document.querySelector('.heading-1').style.display = 'none';
+}
+
+function textAppear (){
+document.getElementById("next").className= "button-on";
+}
+
+function goToNextPage(){
+    location.href='beasts2.html';
+}
+
+function goToMenu(){    
+    location.href='menu.html';
+}
+</script>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link rel="stylesheet" href=beasts-of-burden.css>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap" rel="stylesheet">
+</head>
+
+<h1 class="hidden">beasts of burden</h1>
+<body>
+    <div class="scroll-container">
+  <img src="images/sunset.jpg" alt="sunset">
+  <img src="images/shelbourne-falls.jpg" alt="shelbies 1">
+  <img src="images/shelbourne-falls-2.jpg" alt="shelbies 2">
+  <img src="images/target.jpg" alt="target">
+  <img src="images/mieneke.jpg" alt="mieneke">
+</div>
+
+
+
+<button class="button3" onclick="goToMenu();">menu</button>
+
+</body>
+<script>
+
+
+function swapPhoto(){
+    document.getElementById("shelbies").src="images/sunset.jpg";
+}
+
+function goToMenu(){    
+    location.href='menu.html';
+}
+</script>

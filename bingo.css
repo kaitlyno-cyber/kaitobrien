@@ -1,0 +1,160 @@
+.heading-1 {
+   position: fixed;
+   top: 60%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   color: red;
+   font-family: 'BBH Hegarty', serif;
+}
+
+.paragraph-1 {
+   position: relative;
+   transform: translate(-50%, -50%);
+   color: rgb(255, 255, 255);
+   font-family: 'BBH Hegarty', serif;
+}
+
+.button3 {
+    
+    position: fixed;
+    top: 3%;
+    left: 3%;
+    transform: translate(-50%, -50%);
+    color: rgb(255, 255, 255);
+    font-family: 'BBH Hegarty', serif;
+    outline-style: none;
+    background-color: transparent;
+    border: none;
+    font-size: 24px;
+    }
+
+    .button {
+    
+    position: fixed;
+    top: 80%;
+    left: 80%;
+    transform: translate(-50%, -50%);
+    color: rgb(255, 255, 255);
+    font-family: 'BBH Hegarty', serif;
+    outline-style: none;
+    background-color: transparent;
+    border: none;
+    font-size: 24px;
+    }
+
+    div.scroll-container {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        overflow-y: hidden;
+        height: 100vh;
+        width: 100vw;
+        padding: 0;
+        margin: 0;
+        background-color: red;
+        object-fit: contain;
+    }
+
+    div.scroll-container img {
+        flex: 0 0 100%;
+        width: 100vw;
+        height: 100vh;
+        object-fit: contain; /* use 'cover' to fill and crop instead */
+        display: block;
+        padding: 0;
+    }
+.container {
+   position: fixed;
+   width: 100%;
+   height: 100vh;
+   overflow: hidden;
+
+}
+
+.button-off {
+   position: fixed;
+   top: 80%;
+   left: 80%;
+   transform: translate(-50%, -50%);
+   color: rgb(255, 0, 51);
+   font-family: 'BBH Hegarty', serif;
+   display: none
+}
+
+.button-on {
+   position: fixed;
+   top: 80%;
+   left: 80%;
+   transform: translate(-50%, -50%);
+   color: rgb(255, 255, 255);
+   font-family: 'BBH Hegarty', serif;
+}
+.image {
+   position: fixed;
+   width: 100%;
+   height: 100%;
+   object-fit: contain;
+   z-index: -1;
+}
+
+.hidden
+{
+  display: none;
+}
+
+.hello {
+   position: fixed;
+   top: 90%;
+   left: 85%;
+   transform: translate(-50%, -50%);
+   color: rgb(255, 0, 51);
+   translate: calc();
+}
+
+.bbh-hegarty-regular {
+  font-family: "BBH Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* unvisited link */
+a:link {
+  color: rgb(229, 5, 2);
+}
+
+/* visited link */
+a:visited {
+  color: rgb(229, 5, 2);
+}
+
+/* mouse over link */
+a:hover {
+  color: rgb(255, 0, 238);
+}
+
+/* selected link/when clicked */
+a:active {
+  color: rgb(255, 174, 0);
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  /* path is relative to this CSS file */
+  background-color: red;
+background-size: cover;        
+  background-position: center;   /* center the image */
+  background-repeat: no-repeat;  /* don't tile */
+  background-attachment: fixed;  /* optional: keeps image fixed on scroll */
+  min-height: 100vh;
+}
+
+table, th, td {
+  border: none;
+position: relative;
+top : 15%;
+left: 5%;
+}

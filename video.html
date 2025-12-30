@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link rel="stylesheet" href="bingo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap" rel="stylesheet">
+</head>
+
+<h1 class="hidden">videos</h1>
+
+
+<body>
+    <div class="container">
+
+
+        <table style="width:75%">
+  <tr>
+    <th class="paragraph-1" onclick="beastAppear()">beasts of burden</th>
+    <th class="paragraph-1">hayley's animations</th>
+    <th class="paragraph-1">the train</th>
+  </tr>
+<div class="container">
+    <td colspan="3" style="text-align:center;">
+        <video id="beast" width="1080" height="720" controls style="display:none; max-width:100%; height:auto;">
+            <source src="images/beasts of burden pt 1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </td>
+</tr>
+</div>
+
+    
+  <button class="button3" onclick="goToMenu();">menu</button></body>
+
+<script>
+function swapPhoto(){
+
+    document.getElementById("flotsam").src="images/ocean to ocean 1_final.jpg";
+}
+function hideText(){
+    document.querySelector('.heading-1').style.display = 'none';
+}
+
+function beastAppear (){
+document.getElementById("beast").style.display= "block";
+}
+
+function goToNextPage(){
+    location.href='bingo2.html';
+}
+
+function goToMenu(){    
+    location.href='menu.html';
+}
+</script>x

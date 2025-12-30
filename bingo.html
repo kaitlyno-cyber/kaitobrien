@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link rel="stylesheet" href="bingo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap" rel="stylesheet">
+</head>
+
+<h1 class="hidden">bingo harbor</h1>
+<body>
+    <div class="container">
+        <img id=flotsam src="images/we never really come to the end 1_final.jpg" alt="We Never Really Come To The End photo" class="image">
+        <div class="heading-1">
+            <h2 onmouseover="swapPhoto(); hideText(); textAppear();">Bingo Harbor</h2>
+        </div>
+ 
+
+
+<h2 id="next" class="button-off" onclick="goToNextPage();">next</h2>
+
+<button class="button3" onclick="goToMenu();">menu</button></body>
+
+<script>
+function swapPhoto(){
+
+    document.getElementById("flotsam").src="images/ocean to ocean 1_final.jpg";
+}
+function hideText(){
+    document.querySelector('.heading-1').style.display = 'none';
+}
+
+function textAppear (){
+document.getElementById("next").className= "button-on";
+}
+
+function goToNextPage(){
+    location.href='bingo2.html';
+}
+
+function goToMenu(){    
+    location.href='menu.html';
+}
+</script>
